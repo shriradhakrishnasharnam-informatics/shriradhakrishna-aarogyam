@@ -1,35 +1,40 @@
 # Shri Aarogyam | श्री आरोग्यम्
 
-**Offline-First Personal and Family Health Record Organizer and Medication Schedule Manager**
+**100% Offline-First Personal & Family Health Maintenance, Vitals Monitoring, Medication, Diet & Clinical Record Progressive Web App (PWA)**
 
-[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-B45309?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-1E1B4B?style=for-the-badge)](./LICENSE)
+[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-C2410C?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/)
+[![License: GNU AGPLv3](https://img.shields.io/badge/License-GNU_AGPLv3-1E1B4B?style=for-the-badge)](./LICENSE)
 [![Architecture: Offline-First PWA](https://img.shields.io/badge/PWA-100%25_Offline-0F766E?style=for-the-badge)](#privacy-and-local-first-architecture)
 [![Localization: Trilingual](https://img.shields.io/badge/UI-Hindi_%7C_English_%7C_Sanskrit-D97706?style=for-the-badge)](#trilingual-localization)
 
 ---
 
-## Executive Overview
+## Overview
 
-**Shri Aarogyam** is an open-source, ad-free Progressive Web App (PWA) engineered to help individuals, families, and caregivers organize medical histories, prescriptions, diagnostic reports, and daily medication schedules in a single offline workspace. Designed with high-contrast typography and elderly-friendly navigation, it ensures critical health information remains immediately accessible during clinical consultations and emergencies without requiring an internet connection or cloud account.
+**Shri Aarogyam (श्री आरोग्यम्)** is an open-source, ad-free, zero-telemetry Progressive Web App (PWA) built to help individuals, families, and caregivers manage health histories, vitals, symptoms, medications, diet checklists, prescriptions, lab reports, and doctor visits in one private offline workspace. Designed with high-contrast typography, Grayscale legibility, and an Elder / Large-Text Mode, it keeps critical health context immediately accessible during hospital consultations and emergencies without requiring an internet connection or cloud account.
 
 **Live Application:** [https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/](https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/)
 
 ---
 
-## Core Capabilities
+## Complete Feature Suite
 
-* **Centralized Family Record Vault:** Local organization of prescriptions, laboratory reports, vaccination logs, and clinical consultation notes indexed by family member, date, and category.
-* **Structured Medication Schedules:** Clear dosage, timing (morning, afternoon, evening, night; before/after meals), and refill tracking designed for high legibility by senior family members.
-* **Readable Prescription Structuring:** Organizes entered prescription details into standardized, patient-readable summaries across Hindi, English, and Classical Sanskrit.
-* **Offline Emergency Health Card:** Single-screen, zero-latency summary displaying blood group, known allergies, chronic conditions, active medications, and primary emergency contacts.
-* **Accessible Reading Experience:** Built with `Noto Serif Devanagari` and `Noto Sans Devanagari` typography, Light and Dark modes, and strict high-contrast ratios that remain legible in Grayscale display mode across smartphones and tablets.
+* **Multi-Member Family Profiles & Local Privacy Vault:** Isolate vitals, medications, symptoms, diet rules, prescriptions, and visits for unlimited local family profiles (Self, Mother, Father, Child, Senior, or custom). Includes an optional local **Passphrase Vault Lock** powered by the Web Crypto API (`AES-256-GCM` + `PBKDF2`).
+* **Health Overview Dashboard:** At-a-glance cards displaying latest Blood Pressure & Pulse, Weight & auto-calculated BMI, today's medication adherence progress with 1-tap quick-check buttons, last 7 days symptom summary, upcoming doctor follow-up countdown, low-stock refill alerts, and instant Emergency Card access.
+* **Vitals & Biometrics Tracker + Trend Charts:** Log Blood Pressure (Systolic, Diastolic, Pulse, Arm, Posture), Weight & Waist (with auto-BMI from profile height), Blood Sugar (Fasting / PP / Random), SpO2, Body Temperature (°F / °C), and Daily Water Intake. Pure SVG trend charts (7D / 30D / 90D / All) feature distinct line patterns for Grayscale clarity and educational non-diagnostic reference labels.
+* **Symptom & Side-Effect Journal:** Rapid 1-tap trilingual symptom logging (Nausea, Vomiting, Acidity/Reflux, Headache, Dizziness, Fever, Fatigue, Pain, Breathlessness, Loss of Appetite, Sleep Disturbance, Bowel Changes, and custom entries) with 1–10 severity scale, onset time, duration, suspected trigger, relief action, and a filterable timeline for clinical review.
+* **Medication Schedule, Adherence & Refill Manager:** Structured medicine cards with generic/salt name, dosage, timing slots (Morning / Afternoon / Evening / Night), meal instructions, stock count & low-stock refill alerts, 1-tap `Taken` / `Skipped` / `Delayed` tracking, **Elder-Friendly Voice Read-Aloud** (`speechSynthesis`), and a built-in trilingual **Prescription Shorthand Decoder** (`OD`, `BD/BID`, `TDS/TID`, `QID`, `HS`, `AC`, `PC`, `SOS`, `STAT`).
+* **Diet Rules (Pathya / Apathya) & Allergies:** Two-column visual board separating **Allowed / Recommended** and **Not Allowed / Strictly Avoid** foods (plus Moderation/Conditional), editable starter checklists (Low-Sodium/BP-Friendly, Low-Sugar/Balanced, Gentle Nausea-Friendly Soft Diet, Sattvik/Plant-Based), prominent allergy tags, and a food trigger diary.
+* **Prescriptions, Lab Reports & Clinical Vault:** Store prescriptions, blood/lab reports, imaging scans, discharge summaries, and vaccination records locally in IndexedDB with client-side `<canvas>` image compression, PDF attachments, searchable tags, and a **Structured Prescription Reader** for transcribing handwritten prescriptions into large-font printable trilingual summaries.
+* **Doctor Visits, Follow-Up Radar & Vaccination Log:** Track consultations with live follow-up countdown badges, maintain a **"Questions for Next Doctor Visit"** checklist, and track vaccinations and annual preventive checkups.
+* **Offline Emergency Health Card & A4 Doctor Visit Report:** Full-screen zero-latency Emergency Card (blood group, critical allergies, chronic conditions, active medicines, primary doctor, ICE contacts) plus 1-tap **Print / Save A4 Doctor Summary (PDF)** formatted strictly for A4 with zero side clipping.
+* **Complete Data Portability:** 1-tap **Export JSON Backup**, **Export Encrypted Backup** (`AES-256-GCM`), **Import JSON / Encrypted Backup**, **Export Vitals CSV**, and a **Load Demo Patient / Clear All Data** control.
 
 ---
 
 ## Trilingual Localization
 
-Every interface label, navigation tab, schedule marker, and system prompt switches instantaneously via a persistent top-bar selector:
+Every visible label, heading, tab, vital name, symptom chip, meal timing, shorthand decoder entry, diet template, toast, disclaimer, date, and weekday switches instantaneously via a persistent top-bar selector:
 
 * **Hindi (हिन्दी)**
 * **English**
@@ -39,22 +44,22 @@ Every interface label, navigation tab, schedule marker, and system prompt switch
 
 ## Privacy and Local-First Architecture
 
-* **Zero External Telemetry:** No third-party analytics, no advertising networks, no cloud synchronization by default, and no mandatory sign-in walls.
-* **Device-Only Persistence:** Sensitive health records remain strictly on the user's device inside IndexedDB (`SRK_Aarogyam_DB`) and `localStorage`.
-* **Complete Data Portability:** Includes single-action **Export JSON Backup** and **Import JSON Backup** utilities for offline archiving and device migration.
-* **Installable PWA:** Supports full offline execution via a versioned Service Worker (`sw.js`) and can be installed directly from Chrome, Edge, or Firefox onto mobile and desktop home screens.
+* **Zero External Telemetry:** No ads, no trackers, no analytics, no cloud uploads, and no sign-in walls on first open.
+* **Device-Only Persistence:** Health data remains strictly inside your browser's IndexedDB (`SRK_Aarogyam_DB`) and `localStorage`.
+* **Relative Subpath PWA:** Built with relative paths (`./`), a self-contained SVG badge (`favicon.svg`), `manifest.json`, and a versioned offline-caching Service Worker (`sw.js`) for reliable GitHub Pages deployment (`/shri-aarogyam/`).
+* **Accessible Design:** `Noto Serif Devanagari` and `Noto Sans Devanagari` fonts, tabular numerals for biometrics and dates, Light/Dark themes, an Elder / Large-Text Mode toggle, and strict high contrast legible in Grayscale mode across smartphones and 12-inch tablets.
 
 ---
 
 ## Medical Disclaimer
 
-Shri Aarogyam is strictly an organizational, record-keeping, and scheduling utility. It does **not** provide medical diagnosis, clinical interpretation, drug-interaction verification, or treatment recommendations. Always consult a licensed physician or qualified healthcare professional regarding prescriptions, dosages, and medical decisions.
+Shri Aarogyam is strictly an organizational, tracking, and record-keeping utility. It does **not** provide medical diagnosis, clinical interpretation, drug-interaction checking, or treatment recommendations. Always consult a licensed physician or qualified healthcare professional regarding prescriptions, dosages, symptoms, diet changes, and medical decisions.
 
 ---
 
 ## Local Deployment
 
-No build toolchain or backend server is required to run Shri Aarogyam locally:
+Zero build step or backend server is required:
 
 ```bash
 git clone https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam.git
@@ -66,12 +71,15 @@ Open `http://localhost:8000` in any modern web browser.
 
 ---
 
-## License
+## Legal, Licensing & Contributions
 
-Distributed under the [MIT License](./LICENSE). Free to audit, deploy, and share.
+* **Open-Source License:** Distributed under the **GNU Affero General Public License, Version 3.0 (GNU AGPLv3)** or later. See [`LICENSE`](./LICENSE) for the complete verbatim license text.
+* **Trademark, Commercial Dual-Licensing & Attribution Notice:** See [`NOTICE.md`](./NOTICE.md) (and [`NOTICE`](./NOTICE)) for details on commercial dual-licensing and AGPLv3 Section 7(e) trademark reservation.
+* **Contributor License Agreement (CLA):** External contributions and pull requests are governed by `CLA.md` in [Shriradhakrishnasharnam-Informatics/.github](https://github.com/Shriradhakrishnasharnam-Informatics/.github).
 
 ---
 
 **A Shriradhakrishnasharnam Informatics Initiative**  
 **श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम**  
-**श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः**
+**श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः**  
+[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) · [Source Code (GNU AGPLv3)](https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam)

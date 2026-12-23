@@ -1,0 +1,21 @@
+{
+  "name": "Shri Aarogyam — श्री आरोग्यम्",
+  "short_name": "Shri Aarogyam",
+  "description": "100% Offline-First Personal & Family Health Maintenance, Vitals Monitoring, Medication, Diet & Clinical Record PWA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF7F2",
+  "theme_color": "#D84315",
+  "lang": "hi",
+  "categories": ["health", "medical", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

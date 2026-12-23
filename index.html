@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!--
+ * Shriradhakrishnasharnam Informatics — Shri Software Ecosystem
+ * Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+ *
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
+-->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#D84315">
+  <meta name="description" content="Shri Aarogyam (श्री आरोग्यम्) — 100% offline-first Personal & Family Health Maintenance, Vitals Monitoring, Medication, Diet & Clinical Record PWA.">
+  <title>Shri Aarogyam | श्री आरोग्यम्</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <img src="./favicon.svg" alt="श्री" class="brand-logo" width="40" height="40">
+        <div class="brand-text">
+          <div id="brand-title" class="brand-title">Shri Aarogyam</div>
+          <div id="brand-subtitle" class="brand-subtitle">Offline Personal &amp; Family Health Record</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="sa">संस्कृतम्</button>
+        </div>
+        <button type="button" id="btn-elder" class="ctrl-btn" aria-pressed="false">A+ Large</button>
+        <button type="button" id="btn-theme" class="ctrl-btn">🌙 Dark</button>
+        <button type="button" id="btn-vault" class="ctrl-btn">🔓 Vault</button>
+        <button type="button" id="btn-emergency" class="ctrl-btn emergency-pill">🚨 Emergency Card</button>
+      </div>
+    </div>
+
+    <div class="member-bar">
+      <label for="member-select" class="member-label">
+        <span aria-hidden="true">👤</span>
+        <span id="member-label-text">Profile:</span>
+      </label>
+      <select id="member-select" class="member-select" aria-label="Select family member"></select>
+      <button type="button" id="btn-edit-member" class="btn btn-sm" style="display:none">✎ Edit Profile</button>
+      <button type="button" id="btn-add-member" class="btn btn-sm btn-primary">+ Family Member</button>
+      <div id="member-meta-pills" class="member-meta-pills"></div>
+    </div>
+
+    <nav class="tab-nav" aria-label="Health modules">
+      <div id="tab-nav-inner" class="tab-nav-inner" role="tablist"></div>
+    </nav>
+  </header>
+
+  <main id="app-main" class="app-main" tabindex="-1"></main>
+
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <div id="footer-org" class="footer-brand">A Shriradhakrishnasharnam Informatics Initiative</div>
+      <div class="footer-links">
+        <a id="footer-source" href="https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam" target="_blank" rel="noopener">Source Code (GNU AGPLv3)</a>
+        <span>·</span>
+        <a id="footer-license" href="./LICENSE" target="_blank" rel="noopener">License</a>
+        <span>·</span>
+        <a id="footer-notice" href="./NOTICE.md" target="_blank" rel="noopener">Notice &amp; Trademarks</a>
+        <span>·</span>
+        <a id="footer-about" href="#about">About &amp; Disclaimer</a>
+      </div>
+      <div id="footer-disclaimer" class="footer-disclaimer"></div>
+    </div>
+  </footer>
+
+  <!-- Generic Modal (Profile, Emergency Card, Preview, About/Disclaimer) -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-panel" class="modal-panel">
+      <div class="modal-header">
+        <h2 id="modal-title" style="font-size:1.22rem"></h2>
+        <button type="button" id="modal-close-btn" class="btn btn-sm" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Local Passphrase Vault Lock Overlay -->
+  <div id="vault-lock-screen" class="vault-lock-screen hidden" role="dialog" aria-modal="true" aria-labelledby="vault-title">
+    <div class="vault-box">
+      <img src="./favicon.svg" alt="श्री" width="56" height="56" style="border-radius:14px;margin-bottom:0.75rem">
+      <h2 id="vault-title" style="font-size:1.35rem;margin-bottom:0.65rem">Shri Aarogyam Vault Locked</h2>
+      <form id="vault-unlock-form" class="stack">
+        <div class="field">
+          <input id="vault-pass-input" type="password" required autocomplete="current-password" placeholder="Enter local passphrase">
+        </div>
+        <div id="vault-error" style="color:var(--danger);font-size:0.84rem;font-weight:700"></div>
+        <button type="submit" id="vault-unlock-btn" class="btn btn-primary btn-block">🔓 Unlock</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Dedicated A4 Print Container -->
+  <section id="print-area" aria-hidden="true"></section>
+
+  <script src="./js/i18n.js"></script>
+  <script src="./js/crypto.js"></script>
+  <script src="./js/db.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/modules.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
