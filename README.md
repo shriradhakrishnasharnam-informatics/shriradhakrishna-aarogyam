@@ -47,7 +47,7 @@ Every visible label, heading, tab, vital name, symptom chip, meal timing, shorth
 * **Zero External Telemetry:** No ads, no trackers, no analytics, no cloud uploads, and no sign-in walls on first open.
 * **Device-Only Persistence:** Health data remains strictly inside your browser's IndexedDB (`SRK_Aarogyam_DB`) and `localStorage`.
 * **Relative Subpath PWA:** Built with relative paths (`./`), a self-contained SVG badge (`favicon.svg`), `manifest.json`, and a versioned offline-caching Service Worker (`sw.js`) for reliable GitHub Pages deployment (`/shri-aarogyam/`).
-* **Accessible Design:** `Noto Serif Devanagari` and `Noto Sans Devanagari` fonts, tabular numerals for biometrics and dates, Light/Dark themes, an Elder / Large-Text Mode toggle, and strict high contrast legible in Grayscale mode across smartphones and 12-inch tablets.
+* **Accessible Design:** `Noto Serif Devanagari` and `Noto Sans Devanagari` fonts, tabular numerals for biometrics and dates, Light/Dark themes, an Elder / Large-Text Mode toggle, and strict high contrast legible in Grayscale mode across Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 
 ---
 
