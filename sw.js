@@ -6,11 +6,16 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.0.0-orglogo';
+const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.1.0-portalicons';
 const CORE_ASSETS = [
   './',
   './index.html',
   './favicon.svg',
+  './assets/icons/icon-512.png',
+  './assets/icons/icon-192.png',
+  './assets/icons/apple-touch-icon.png',
+  './assets/icons/shriradhakrishna-aarogyam-logo.svg',
+  './assets/icons/shriradhakrishna-aarogyam-icon.svg',
   './manifest.json',
   './css/styles.css',
   './js/i18n.js',
