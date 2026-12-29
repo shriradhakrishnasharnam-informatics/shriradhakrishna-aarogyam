@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 # Shri Aarogyam | श्री आरोग्यम्
 
 **100% Offline-First Personal & Family Health Maintenance, Vitals Monitoring, Medication, Diet & Clinical Record Progressive Web App (PWA)**
