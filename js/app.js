@@ -904,14 +904,17 @@ SA.App = (() => {
         if (readout) readout.textContent = `${val}/10 (${sevLabel})`;
         if (bar) bar.innerHTML = Array.from({ length: 10 }, (_, i) => `<span class="sev-seg ${i < val ? sevCls : ''}"></span>`).join('');
       } else if (el.dataset.action === 'search-records') {
-        state.ui.recordSearch = el.value;
-        const pos = el.selectionStart;
-        renderMain();
-        const ref = document.getElementById('record-search-input');
-        if (ref) {
-          ref.focus();
-          ref.setSelectionRange(pos, pos);
-        }
+        clearTimeout(el._searchTimer);
+        el._searchTimer = setTimeout(() => {
+          state.ui.recordSearch = el.value;
+          const pos = el.selectionStart;
+          renderMain();
+          const ref = document.getElementById('record-search-input');
+          if (ref) {
+            ref.focus();
+            try { if (pos != null) ref.setSelectionRange(pos, pos); } catch (_) {}
+          }
+        }, 150);
       }
     });
 
@@ -926,8 +929,13 @@ SA.App = (() => {
   async function init() {
     applyThemeAndPrefs();
     bindEvents();
-    await SA.DB.open();
-    await loadProfilesAndMemberData();
+    try {
+      await SA.DB.open();
+      await loadProfilesAndMemberData();
+    } catch (err) {
+      console.error('IndexedDB init warning:', err);
+      toast('Local storage notice: unable to open database in this browser context.');
+    }
     renderAll();
 
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {

@@ -6,7 +6,7 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.2.0-20261229';
+const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.3.0-20261229';
 const CORE_ASSETS = [
   './',
   './index.html',

@@ -137,8 +137,12 @@ SA.DB = (() => {
 
   async function importAll(payload, replaceExisting = true) {
     const source = payload && payload.data ? payload.data : payload;
-    if (!source || typeof source !== 'object') {
+    if (!source || typeof source !== 'object' || Array.isArray(source)) {
       throw new Error('INVALID_BACKUP');
+    }
+    const hasRecognizedStore = STORES.some((s) => Array.isArray(source[s]));
+    if (!hasRecognizedStore) {
+      throw new Error('INVALID_BACKUP_SCHEMA');
     }
     if (replaceExisting) {
       await clearAll();
@@ -157,6 +161,7 @@ SA.DB = (() => {
         });
         tx.oncomplete = () => resolve(true);
         tx.onerror = () => reject(tx.error);
+        tx.onabort = () => reject(tx.error || new Error('TX_ABORTED'));
       });
     }
     return true;
