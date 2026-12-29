@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -11,16 +11,16 @@ window.SA = window.SA || {};
 SA.I18N = (() => {
   const STRINGS = {
     en: {
-      appName: 'Shri Aarogyam',
+      appName: 'Shriradhakrishna Aarogyam',
       appSub: 'Offline Personal & Family Health Record',
       footerOrg: 'A Shriradhakrishnasharnam Informatics Initiative',
       footerSource: 'Source Code (GNU AGPLv3)',
       footerLicense: 'License',
       footerNotice: 'Notice & Trademarks',
       footerAbout: 'About & Disclaimer',
-      disclaimerShort: 'Medical Disclaimer: Shri Aarogyam is strictly an organizational, tracking, and record-keeping utility—not a diagnostic tool, clinical advisor, or substitute for a licensed physician.',
+      disclaimerShort: 'Medical Disclaimer: Shriradhakrishna Aarogyam is strictly an organizational, tracking, and record-keeping utility—not a diagnostic tool, clinical advisor, or substitute for a licensed physician.',
       disclaimerTitle: 'Medical Disclaimer & Privacy Guarantee',
-      disclaimerBody: 'Shri Aarogyam is designed solely to help individuals and families record personal vitals, symptoms, diet checklists, medications, and medical documents locally on their own device. It does NOT provide medical diagnosis, clinical interpretation, drug-interaction verification, emergency triage, or treatment advice. Always consult a licensed physician or qualified healthcare professional before starting, stopping, or changing any medication or diet.',
+      disclaimerBody: 'Shriradhakrishna Aarogyam is designed solely to help individuals and families record personal vitals, symptoms, diet checklists, medications, and medical documents locally on their own device. It does NOT provide medical diagnosis, clinical interpretation, drug-interaction verification, emergency triage, or treatment advice. Always consult a licensed physician or qualified healthcare professional before starting, stopping, or changing any medication or diet.',
       privacyGuarantee: '100% Offline & Private: Zero ads, zero trackers, zero cloud uploads, and zero login walls. All data stays strictly inside IndexedDB (SRK_Aarogyam_DB) on this device.',
 
       // Header controls
@@ -73,7 +73,7 @@ SA.I18N = (() => {
       errorToast: 'Please check required fields.',
       today: 'Today',
       noDataYet: 'No entries logged yet.',
-      welcomeTitle: 'Welcome to Shri Aarogyam',
+      welcomeTitle: 'Welcome to Shriradhakrishna Aarogyam',
       welcomeDesc: 'No personal data is pre-filled. Create a local family profile to begin tracking vitals, symptoms, medicines, diet, and reports privately—or load a clearly labeled synthetic demo patient to explore every chart and view.',
       demoLoadedToast: 'Synthetic demo patient loaded.',
       allClearedToast: 'All local data cleared.',
@@ -464,13 +464,13 @@ SA.I18N = (() => {
         passphrasePrompt: 'Enter a passphrase to encrypt this backup (remember it — it cannot be recovered):',
         passphraseDecrypt: 'Enter passphrase to decrypt this backup:',
         vaultTitle: 'Local Privacy Vault Lock (AES-256-GCM)',
-        vaultDesc: 'Optionally require a local passphrase on this browser to open Shri Aarogyam. Zero cloud accounts involved.',
+        vaultDesc: 'Optionally require a local passphrase on this browser to open Shriradhakrishna Aarogyam. Zero cloud accounts involved.',
         vaultEnabled: 'Vault lock is ENABLED on this browser.',
         vaultDisabled: 'Vault lock is currently OFF.',
         enableVault: 'Enable Vault Lock',
         disableVault: 'Disable Vault Lock',
         lockNow: 'Lock Screen Now',
-        unlockTitle: 'Shri Aarogyam Vault Locked',
+        unlockTitle: 'Shriradhakrishna Aarogyam Vault Locked',
         unlockPlaceholder: 'Enter local passphrase',
         unlockBtn: 'Unlock',
         wrongPassphrase: 'Incorrect passphrase. Please try again.',
@@ -482,7 +482,7 @@ SA.I18N = (() => {
 
       // Print report headings
       print: {
-        title: 'Clinical Visit Summary — Shri Aarogyam',
+        title: 'Clinical Visit Summary — Shriradhakrishna Aarogyam',
         generated: 'Generated locally on',
         allergies: 'CRITICAL ALLERGIES',
         vitalsSummary: 'Vitals Summary (Last 30 Days)',
@@ -495,22 +495,22 @@ SA.I18N = (() => {
         allowed: 'Allowed / Recommended',
         avoid: 'Not Allowed / Avoid',
         followUp: 'Upcoming Follow-Up & Open Questions',
-        footerLeft: 'Shri Aarogyam — A Shriradhakrishnasharnam Informatics Initiative',
+        footerLeft: 'Shriradhakrishna Aarogyam — A Shriradhakrishnasharnam Informatics Initiative',
         footerRight: 'Organizational record only; verify clinically with physician.'
       }
     },
 
     hi: {
-      appName: 'श्री आरोग्यम्',
+      appName: 'श्रीराधाकृष्ण आरोग्यम्',
       appSub: 'ऑफ़लाइन व्यक्तिगत एवं परिवार स्वास्थ्य अभिलेख',
       footerOrg: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
       footerSource: 'स्रोत कोड (GNU AGPLv3)',
       footerLicense: 'लाइसेंस',
       footerNotice: 'सूचना एवं ट्रेडमार्क',
       footerAbout: 'परिचय एवं अस्वीकरण',
-      disclaimerShort: 'चिकित्सा अस्वीकरण: श्री आरोग्यम् केवल स्वास्थ्य रिकॉर्ड व्यवस्थित करने और ट्रैक करने का उपकरण है — यह निदान उपकरण, चिकित्सीय सलाह या लाइसेंस प्राप्त चिकित्सक का विकल्प नहीं है।',
+      disclaimerShort: 'चिकित्सा अस्वीकरण: श्रीराधाकृष्ण आरोग्यम् केवल स्वास्थ्य रिकॉर्ड व्यवस्थित करने और ट्रैक करने का उपकरण है — यह निदान उपकरण, चिकित्सीय सलाह या लाइसेंस प्राप्त चिकित्सक का विकल्प नहीं है।',
       disclaimerTitle: 'चिकित्सा अस्वीकरण एवं गोपनीयता आश्वासन',
-      disclaimerBody: 'श्री आरोग्यम् केवल व्यक्तियों और परिवारों को उनके अपने उपकरण पर जीवन-संकेत (BP, वजन, शर्करा), लक्षण, पथ्य-अपथ्य नियम, दवाइयाँ और मेडिकल दस्तावेज़ सुरक्षित रखने में सहायता हेतु बनाया गया है। यह रोग-निदान, औषधि-प्रतिक्रिया जाँच या उपचार सलाह नहीं देता। कोई भी दवा या आहार बदलने से पहले योग्य चिकित्सक से परामर्श अवश्य लें।',
+      disclaimerBody: 'श्रीराधाकृष्ण आरोग्यम् केवल व्यक्तियों और परिवारों को उनके अपने उपकरण पर जीवन-संकेत (BP, वजन, शर्करा), लक्षण, पथ्य-अपथ्य नियम, दवाइयाँ और मेडिकल दस्तावेज़ सुरक्षित रखने में सहायता हेतु बनाया गया है। यह रोग-निदान, औषधि-प्रतिक्रिया जाँच या उपचार सलाह नहीं देता। कोई भी दवा या आहार बदलने से पहले योग्य चिकित्सक से परामर्श अवश्य लें।',
       privacyGuarantee: '100% ऑफ़लाइन और निजी: शून्य विज्ञापन, शून्य ट्रैकर, शून्य क्लाउड अपलोड और बिना लॉगिन। सभी जानकारी केवल इसी उपकरण के IndexedDB (SRK_Aarogyam_DB) में रहती है।',
 
       elderMode: 'अ+ बड़ा फ़ॉन्ट',
@@ -560,7 +560,7 @@ SA.I18N = (() => {
       errorToast: 'कृपया आवश्यक जानकारी जाँचें।',
       today: 'आज',
       noDataYet: 'अभी कोई प्रविष्टि दर्ज नहीं है।',
-      welcomeTitle: 'श्री आरोग्यम् में आपका स्वागत है',
+      welcomeTitle: 'श्रीराधाकृष्ण आरोग्यम् में आपका स्वागत है',
       welcomeDesc: 'यहाँ कोई व्यक्तिगत डेटा पहले से नहीं भरा है। स्वास्थ्य रिकॉर्ड शुरू करने के लिए परिवार की प्रोफ़ाइल बनाएँ — या सभी चार्ट देखने के लिए स्पष्ट रूप से चिह्नित डेमो रोगी लोड करें।',
       demoLoadedToast: 'नमूना डेमो रोगी लोड किया गया।',
       allClearedToast: 'सारा स्थानीय डेटा साफ़ किया गया।',
@@ -941,13 +941,13 @@ SA.I18N = (() => {
         passphrasePrompt: 'इस बैकअप को एन्क्रिप्ट करने के लिए पासफ़्रेज़ लिखें (इसे याद रखें):',
         passphraseDecrypt: 'बैकअप खोलने के लिए पासफ़्रेज़ दर्ज करें:',
         vaultTitle: 'लोकल गोपनीयता वॉल्ट लॉक (AES-256-GCM)',
-        vaultDesc: 'चाहें तो इस ब्राउज़र में श्री आरोग्यम् खोलने हेतु लोकल पासफ़्रेज़ लॉक लगाएँ। किसी क्लाउड खाते की आवश्यकता नहीं।',
+        vaultDesc: 'चाहें तो इस ब्राउज़र में श्रीराधाकृष्ण आरोग्यम् खोलने हेतु लोकल पासफ़्रेज़ लॉक लगाएँ। किसी क्लाउड खाते की आवश्यकता नहीं।',
         vaultEnabled: 'इस ब्राउज़र पर वॉल्ट लॉक सक्रिय है।',
         vaultDisabled: 'वॉल्ट लॉक अभी बंद है।',
         enableVault: 'वॉल्ट लॉक चालू करें',
         disableVault: 'वॉल्ट लॉक बंद करें',
         lockNow: 'अभी लॉक करें',
-        unlockTitle: 'श्री आरोग्यम् वॉल्ट लॉक है',
+        unlockTitle: 'श्रीराधाकृष्ण आरोग्यम् वॉल्ट लॉक है',
         unlockPlaceholder: 'लोकल पासफ़्रेज़ दर्ज करें',
         unlockBtn: 'खोलें',
         wrongPassphrase: 'गलत पासफ़्रेज़। कृपया पुनः प्रयास करें।',
@@ -958,7 +958,7 @@ SA.I18N = (() => {
       },
 
       print: {
-        title: 'डॉक्टर विज़िट सारांश — श्री आरोग्यम्',
+        title: 'डॉक्टर विज़िट सारांश — श्रीराधाकृष्ण आरोग्यम्',
         generated: 'स्थानीय रूप से निर्मित तिथि',
         allergies: 'गंभीर एलर्जी',
         vitalsSummary: 'जीवन-संकेत सारांश (पिछले 30 दिन)',
@@ -971,22 +971,22 @@ SA.I18N = (() => {
         allowed: 'खाने योग्य (पथ्य)',
         avoid: 'वर्जित (अपथ्य)',
         followUp: 'आगामी फ़ॉलो-अप व प्रश्न',
-        footerLeft: 'श्री आरोग्यम् — श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
+        footerLeft: 'श्रीराधाकृष्ण आरोग्यम् — श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
         footerRight: 'केवल व्यवस्थित रिकॉर्ड; चिकित्सक द्वारा सत्यापित करें।'
       }
     },
 
     sa: {
-      appName: 'श्री आरोग्यम्',
+      appName: 'श्रीराधाकृष्ण आरोग्यम्',
       appSub: 'ऑफ़लाइन व्यक्तिगत-कौटुम्बिक-स्वास्थ्य-अभिलेखः',
       footerOrg: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
       footerSource: 'मूलस्रोतसङ्केतः (GNU AGPLv3)',
       footerLicense: 'अनुज्ञापत्रम्',
       footerNotice: 'सूचना व्यापारचिह्नानि च',
       footerAbout: 'परिचयः अस्वीकरणं च',
-      disclaimerShort: 'चिकित्सा-अस्वीकरणम्: श्री आरोग्यम् केवलं स्वास्थ्य-अभिलेख-व्यवस्थापनार्थं निर्मितम् उपकरणम् अस्ति — एतत् रोगनिदानयन्त्रं चिकित्सापरामर्शो वा चिकित्सकस्य विकल्पः नास्ति।',
+      disclaimerShort: 'चिकित्सा-अस्वीकरणम्: श्रीराधाकृष्ण आरोग्यम् केवलं स्वास्थ्य-अभिलेख-व्यवस्थापनार्थं निर्मितम् उपकरणम् अस्ति — एतत् रोगनिदानयन्त्रं चिकित्सापरामर्शो वा चिकित्सकस्य विकल्पः नास्ति।',
       disclaimerTitle: 'चिकित्सा-अस्वीकरणं गोपनीयता-प्रतिज्ञा च',
-      disclaimerBody: 'श्री आरोग्यम् केवलं जनानां कुटुम्बानां च कृते स्वकीये उपकरणे रक्तचाप-भार-लक्षण-पथ्यापथ्य-औषध-लेखानां रक्षणार्थम् अस्ति। एतत् रोगनिदानं चिकित्सापरामर्शं वा न ददाति। किमपि औषधं पथ्यं वा परिवर्तयितुं पूर्वम् अधिकारी चिकित्सकः अवशयम् परामर्ष्टव्यः।',
+      disclaimerBody: 'श्रीराधाकृष्ण आरोग्यम् केवलं जनानां कुटुम्बानां च कृते स्वकीये उपकरणे रक्तचाप-भार-लक्षण-पथ्यापथ्य-औषध-लेखानां रक्षणार्थम् अस्ति। एतत् रोगनिदानं चिकित्सापरामर्शं वा न ददाति। किमपि औषधं पथ्यं वा परिवर्तयितुं पूर्वम् अधिकारी चिकित्सकः अवशयम् परामर्ष्टव्यः।',
       privacyGuarantee: '100% ऑफ़लाइन गोपनीयं च: न विज्ञापनानि, न अनुवर्तकाः, न मेघसङ्ग्रहणम्, न प्रवेशबन्धनम्। सर्वं तथ्यम् अस्यैव उपकरणस्य IndexedDB (SRK_Aarogyam_DB) मध्ये सुरक्षितं तिष्ठति।',
 
       elderMode: 'अ+ बृहदक्षरम्',
@@ -1036,7 +1036,7 @@ SA.I18N = (() => {
       errorToast: 'कृपया आवश्यकानि विवरणानि परीक्ष्यन्ताम्।',
       today: 'अद्य',
       noDataYet: 'अद्यापि किमपि न लिखितम्।',
-      welcomeTitle: 'श्री आरोग्यम् मध्ये स्वागतम्',
+      welcomeTitle: 'श्रीराधाकृष्ण आरोग्यम् मध्ये स्वागतम्',
       welcomeDesc: 'अत्र पूर्वतः कोऽपि व्यक्तिगतदत्तांशः नास्ति। लेखनमारब्धुं कुटुम्बपरिचयं सृजन्तु — अथवा सर्वान् आलेखान् द्रष्टुं निदर्शनरोगिणम् आरोपयन्तु।',
       demoLoadedToast: 'निदर्शनरोगी आरोपितः।',
       allClearedToast: 'सर्वः स्थानिकदत्तांशः शुद्धः।',
@@ -1417,13 +1417,13 @@ SA.I18N = (() => {
         passphrasePrompt: 'अस्याः प्रतिलिपेः गुप्तीकरणाय कुञ्चिकावाक्यं लिखन्तु:',
         passphraseDecrypt: 'प्रतिलिपिम उद्घाटयितुं कुञ्चिकावाक्यं लिखन्तु:',
         vaultTitle: 'स्थानिक-गोपनीयता-तालाबन्धः (AES-256-GCM)',
-        vaultDesc: 'इच्छया अस्य ब्राउज़र् कृते स्थानिककुञ्चिकया श्री आरोग्यम् रक्ष्यताम्।',
+        vaultDesc: 'इच्छया अस्य ब्राउज़र् कृते स्थानिककुञ्चिकया श्रीराधाकृष्ण आरोग्यम् रक्ष्यताम्।',
         vaultEnabled: 'तालाबन्धः सक्रियः अस्ति।',
         vaultDisabled: 'तालाबन्धः निष्क्रियः अस्ति।',
         enableVault: 'तालाबन्धः क्रियताम्',
         disableVault: 'तालाबन्धः निरस्यताम्',
         lockNow: 'अधुना बध्यताम्',
-        unlockTitle: 'श्री आरोग्यम् तालाबद्धम् अस्ति',
+        unlockTitle: 'श्रीराधाकृष्ण आरोग्यम् तालाबद्धम् अस्ति',
         unlockPlaceholder: 'कुञ्चिकावाक्यं लिखन्तु',
         unlockBtn: 'उद्घाट्यताम्',
         wrongPassphrase: 'अशुद्धं कुञ्चिकावाक्यम्। पुनः प्रयत्यताम्।',
@@ -1434,7 +1434,7 @@ SA.I18N = (() => {
       },
 
       print: {
-        title: 'चिकित्सक-परामर्श-सारांशः — श्री आरोग्यम्',
+        title: 'चिकित्सक-परामर्श-सारांशः — श्रीराधाकृष्ण आरोग्यम्',
         generated: 'स्थानिकनिर्माणतिथिः',
         allergies: 'गम्भीर-प्रत्यूर्जता',
         vitalsSummary: 'जीवनसङ्केतसारांशः (गत-30-दिनानि)',
@@ -1447,7 +1447,7 @@ SA.I18N = (() => {
         allowed: 'पथ्यम् (सेवनीयम्)',
         avoid: 'अपथ्यम् (वर्जनीयम्)',
         followUp: 'आगामी अनुसरणं प्रश्नाश्च',
-        footerLeft: 'श्री आरोग्यम् — श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
+        footerLeft: 'श्रीराधाकृष्ण आरोग्यम् — श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
         footerRight: 'केवलं व्यवस्थित-अभिलेखः; चिकित्सकेन परीक्ष्यताम्।'
       }
     }

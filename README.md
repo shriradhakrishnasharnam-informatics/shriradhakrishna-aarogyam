@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
-# Shri Aarogyam | श्री आरोग्यम्
+# Shriradhakrishna Aarogyam | श्रीराधाकृष्ण आरोग्यम्
 
 **100% Offline-First Personal & Family Health Maintenance, Vitals Monitoring, Medication, Diet & Clinical Record Progressive Web App (PWA)**
 
-[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-C2410C?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/)
+[![Live Application](https://img.shields.io/badge/Live_App-GitHub_Pages-C2410C?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-aarogyam/)
 [![License: GNU AGPLv3](https://img.shields.io/badge/License-GNU_AGPLv3-1E1B4B?style=for-the-badge)](./LICENSE)
 [![Architecture: Offline-First PWA](https://img.shields.io/badge/PWA-100%25_Offline-0F766E?style=for-the-badge)](#privacy-and-local-first-architecture)
 [![Localization: Trilingual](https://img.shields.io/badge/UI-Hindi_%7C_English_%7C_Sanskrit-D97706?style=for-the-badge)](#trilingual-localization)
@@ -15,9 +11,9 @@
 
 ## Overview
 
-**Shri Aarogyam (श्री आरोग्यम्)** is an open-source, ad-free, zero-telemetry Progressive Web App (PWA) built to help individuals, families, and caregivers manage health histories, vitals, symptoms, medications, diet checklists, prescriptions, lab reports, and doctor visits in one private offline workspace. Designed with high-contrast typography, Grayscale legibility, and an Elder / Large-Text Mode, it keeps critical health context immediately accessible during hospital consultations and emergencies without requiring an internet connection or cloud account.
+**Shriradhakrishna Aarogyam (श्रीराधाकृष्ण आरोग्यम्)** is an open-source, ad-free, zero-telemetry Progressive Web App (PWA) built to help individuals, families, and caregivers manage health histories, vitals, symptoms, medications, diet checklists, prescriptions, lab reports, and doctor visits in one private offline workspace. Designed with high-contrast typography, Grayscale legibility, and an Elder / Large-Text Mode, it keeps critical health context immediately accessible during hospital consultations and emergencies without requiring an internet connection or cloud account.
 
-**Live Application:** [https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/](https://shriradhakrishnasharnam-informatics.github.io/shri-aarogyam/)
+**Live Application:** [https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-aarogyam/](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-aarogyam/)
 
 ---
 
@@ -50,14 +46,14 @@ Every visible label, heading, tab, vital name, symptom chip, meal timing, shorth
 
 * **Zero External Telemetry:** No ads, no trackers, no analytics, no cloud uploads, and no sign-in walls on first open.
 * **Device-Only Persistence:** Health data remains strictly inside your browser's IndexedDB (`SRK_Aarogyam_DB`) and `localStorage`.
-* **Relative Subpath PWA:** Built with relative paths (`./`), a self-contained SVG badge (`favicon.svg`), `manifest.json`, and a versioned offline-caching Service Worker (`sw.js`) for reliable GitHub Pages deployment (`/shri-aarogyam/`).
+* **Relative Subpath PWA:** Built with relative paths (`./`), a self-contained SVG badge (`favicon.svg`), `manifest.json`, and a versioned offline-caching Service Worker (`sw.js`) for reliable GitHub Pages deployment (`/shriradhakrishna-aarogyam/`).
 * **Accessible Design:** `Noto Serif Devanagari` and `Noto Sans Devanagari` fonts, tabular numerals for biometrics and dates, Light/Dark themes, an Elder / Large-Text Mode toggle, and strict high contrast legible in Grayscale mode across Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 
 ---
 
 ## Medical Disclaimer
 
-Shri Aarogyam is strictly an organizational, tracking, and record-keeping utility. It does **not** provide medical diagnosis, clinical interpretation, drug-interaction checking, or treatment recommendations. Always consult a licensed physician or qualified healthcare professional regarding prescriptions, dosages, symptoms, diet changes, and medical decisions.
+Shriradhakrishna Aarogyam is strictly an organizational, tracking, and record-keeping utility. It does **not** provide medical diagnosis, clinical interpretation, drug-interaction checking, or treatment recommendations. Always consult a licensed physician or qualified healthcare professional regarding prescriptions, dosages, symptoms, diet changes, and medical decisions.
 
 ---
 
@@ -66,8 +62,8 @@ Shri Aarogyam is strictly an organizational, tracking, and record-keeping utilit
 Zero build step or backend server is required:
 
 ```bash
-git clone https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam.git
-cd shri-aarogyam
+git clone https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-aarogyam.git
+cd shriradhakrishna-aarogyam
 python3 -m http.server 8000
 ```
 
@@ -86,4 +82,13 @@ Open `http://localhost:8000` in any modern web browser.
 **A Shriradhakrishnasharnam Informatics Initiative**  
 **श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम**  
 **श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः**  
-[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) · [Source Code (GNU AGPLv3)](https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam)
+[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) · [Source Code (GNU AGPLv3)](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-aarogyam)
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
+</div>

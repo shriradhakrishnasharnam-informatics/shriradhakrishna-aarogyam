@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -306,7 +306,7 @@ SA.App = (() => {
           GNU Affero General Public License v3.0 (GNU AGPLv3) ·
           <a href="./LICENSE" target="_blank" rel="noopener">LICENSE</a> ·
           <a href="./NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> ·
-          <a href="https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam" target="_blank" rel="noopener">${esc(t('footerSource'))}</a>
+          <a href="https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-aarogyam" target="_blank" rel="noopener">${esc(t('footerSource'))}</a>
         </p>
       </div>`);
   }
@@ -383,7 +383,7 @@ SA.App = (() => {
       v.spo2, v.temp, v.tempUnit, v.waterGlasses, v.notes
     ].map(escCsv).join(','));
     const csv = [headers.join(','), ...rows].join('\n');
-    downloadFile(`shri-aarogyam-vitals-${p.name.replace(/\s+/g, '-').toLowerCase()}.csv`, csv, 'text/csv;charset=utf-8');
+    downloadFile(`shriradhakrishna-aarogyam-vitals-${p.name.replace(/\s+/g, '-').toLowerCase()}.csv`, csv, 'text/csv;charset=utf-8');
     toast(t('tools.exportOk'));
   }
 
@@ -582,7 +582,7 @@ SA.App = (() => {
     }
     if (action === 'export-json') {
       const dump = await SA.DB.exportAll();
-      downloadFile(`shri-aarogyam-backup-${SA.Modules.todayISO()}.json`, JSON.stringify(dump, null, 2), 'application/json');
+      downloadFile(`shriradhakrishna-aarogyam-backup-${SA.Modules.todayISO()}.json`, JSON.stringify(dump, null, 2), 'application/json');
       toast(t('tools.exportOk'));
       return;
     }
@@ -592,7 +592,7 @@ SA.App = (() => {
       if (!pass || pass.length < 4) return toast(t('tools.vaultMinLen'));
       const dump = await SA.DB.exportAll();
       const env = await SA.Crypto.encryptJSON(dump, pass);
-      downloadFile(`shri-aarogyam-encrypted-${SA.Modules.todayISO()}.json`, JSON.stringify(env, null, 2), 'application/json');
+      downloadFile(`shriradhakrishna-aarogyam-encrypted-${SA.Modules.todayISO()}.json`, JSON.stringify(env, null, 2), 'application/json');
       toast(t('tools.exportOk'));
       return;
     }
