@@ -178,6 +178,8 @@ SA.App = (() => {
   }
 
   function renderFooter() {
+    const chEl = document.getElementById('connect-heading'); if (chEl) chEl.textContent = t('connectHeading');
+    const cyEl = document.getElementById('connect-yt-label'); if (cyEl) cyEl.textContent = t('officialChannel');
     document.getElementById('footer-org').textContent = t('footerOrg');
     document.getElementById('footer-source').textContent = t('footerSource');
     document.getElementById('footer-license').textContent = t('footerLicense');
