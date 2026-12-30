@@ -6,7 +6,7 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.4.0-20261230';
+const CACHE_NAME = 'shriradhakrishna-aarogyam-v1.4.0-20261230-c20261230';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -48,7 +48,7 @@ self.addEventListener('fetch', (event) => {
   // Only handle same-origin and Google Fonts caching safely
   if (url.origin === self.location.origin) {
     event.respondWith(
-      caches.match(req).then((cached) => {
+      caches.match(req, { ignoreSearch: true }).then((cached) => {
         if (cached) {
           // Stale-while-revalidate for local assets
           fetch(req).then((res) => {
@@ -69,7 +69,7 @@ self.addEventListener('fetch', (event) => {
     );
   } else if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
     event.respondWith(
-      caches.match(req).then((cached) => cached || fetch(req).then((res) => {
+      caches.match(req, { ignoreSearch: true }).then((cached) => cached || fetch(req).then((res) => {
         if (res && res.ok) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));

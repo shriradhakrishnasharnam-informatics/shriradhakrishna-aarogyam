@@ -1466,6 +1466,9 @@ table.data-table tbody tr:hover {
 
 /* Separate Connect Section (Official YouTube Channel, LinkedIn, X) */
 .srk-connect-section {
+  box-sizing: border-box;
+  text-align: center;
+  justify-content: center;
   width: 100%;
   background: var(--bg-subtle);
   border-top: 1.5px solid var(--border);
